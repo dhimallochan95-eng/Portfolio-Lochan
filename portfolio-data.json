@@ -1,0 +1,66 @@
+{
+  "name": "Lochan Dhimal",
+  "location": "Itahari, Nepal",
+  "experience": "2.5+ years",
+  "email": "dhimallochan95@gmail.com",
+  "phone": "+9779705426184",
+  "services": [
+    {
+      "name": "Web Development",
+      "value": "Build a fast, accessible website that turns visitors into inquiries.",
+      "deliverables": [
+        "Responsive pages",
+        "custom interfaces",
+        "deployment guidance"
+      ]
+    },
+    {
+      "name": "Graphics Designing",
+      "value": "Create a recognizable visual identity across channels.",
+      "deliverables": [
+        "Logo concepts",
+        "brand assets",
+        "social graphics"
+      ]
+    },
+    {
+      "name": "SEO",
+      "value": "Improve discoverability with a practical search strategy.",
+      "deliverables": [
+        "Technical audit",
+        "keyword mapping",
+        "on-page recommendations"
+      ]
+    },
+    {
+      "name": "Content Writing",
+      "value": "Communicate your value with clear, purposeful copy.",
+      "deliverables": [
+        "Website copy",
+        "articles",
+        "content briefs"
+      ]
+    },
+    {
+      "name": "Social Media Management",
+      "value": "Build a consistent presence with purposeful campaigns.",
+      "deliverables": [
+        "Content calendar",
+        "creative assets",
+        "reporting"
+      ]
+    }
+  ],
+  "payments": {
+    "international": [
+      "PayPal",
+      "Payoneer",
+      "Skrill"
+    ],
+    "local": [
+      "eSewa",
+      "Khalti",
+      "Mobile Banking (Nepal)"
+    ]
+  }
+}
